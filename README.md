@@ -1,1 +1,2 @@
 # Manuel-Conde-Montero
+Vino a la Argentina siendo niño y en Buenos Aires hizo sus estudios. Aquí se formó su cultura y despertó su afición por las letras, la historia y los estudios bibliográficos. Desde joven se incorporó al personal del banco de la nación y en sus distintas esferas se lo estimaba por su capacidad y su invariable laboriosidad. Luego Conde Montero se acogió al retiro, y más exclusivamente consagrándose al periodismo ingresando a colaborar al diario La Nación se le deben numerosas publicaciones de carácter histórico y bibliográfico. 
